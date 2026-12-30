@@ -1,0 +1,8 @@
+{
+  "name": "personaje-animado-educativo",
+  "private": true,
+  "dependencies": {
+    "@fontsource/lilita-one": "6.0.0",
+    "playwright": "1.63.0"
+  }
+}

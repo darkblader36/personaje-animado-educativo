@@ -1,0 +1,14 @@
+node_modules/
+.env*
+__pycache__/
+# cuadros, pruebas y videos generados
+fr/
+pz*/
+st/
+st2/
+s[0-9]/
+*.jpg
+*.mp4
+*.wav
+*.zip
+canal/v*.png

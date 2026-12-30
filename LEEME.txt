@@ -1,0 +1,9 @@
+PROYECTO MAPO - respaldo editable
+Si se pierde el espacio de trabajo, sube este ZIP a una conversacion nueva y pide continuar la serie.
+engine.js, hosts.js, film.js, render.js, mix.py : motor, Mapo y episodio 1 (picante)
+ep2/ : bostezo    ep3/ : dedos arrugados  (guion en words.json, voces en au/ y raw/, dibujo en ep.js, musica en mix.py)
+ep4/ : hipo (dibujo en own1.js y own2.js, musica en mix.py)
+ep5/ : cebolla (dibujo en own1.js y own2.js, musica en mixown.py)
+ep6/ : cosquillas (dibujo en own1.js y own2.js, musica en mixown.py)
+canal/ : foto de perfil, portada y descripcion de YouTube (canal.js y dibujo.js)
+Requiere Node con playwright y @fontsource/lilita-one, Python con numpy, scipy, librosa, soundfile, y ffmpeg.
