@@ -36,3 +36,17 @@ bash enc.sh                                 # crea mapo_cosquillas.mp4
 ```
 
 El último número es el total de cuadros (duración × 30). Los videos, cuadros y WAV no se guardan en el repositorio: se vuelven a generar con estos pasos.
+
+## Chistes insertados (episodios 1, 2 y 3)
+
+Los tres primeros videos tienen escenas cómicas intercaladas sin rehacer el original:
+
+- `gag/lib.js`: inserta las escenas en la línea de tiempo y trae personajes y utilería compartidos.
+- `gag/gags.js`, `ep2/gag/gags.js`, `ep3/gag/gags.js`: las escenas de cada episodio.
+- `gag/prep.py`: voces, tiempos y puntos de corte (genera `gag/gag.json`).
+- `gag/mezcla.py`: música y efectos de los chistes, empalmados con la mezcla original (la que sale de `mix.py`). Después se normaliza con `ep6/norm.py`.
+- `gag/parche.py`: repinta solo un rango de cuadros.
+
+Para renderizar la versión original sin chistes: `SIN_CHISTES=1 node render.js ...`
+
+El episodio 1 empieza y termina en una cocina mexicana (función `cocina` en `film.js`), ya no en el fondo verde.
