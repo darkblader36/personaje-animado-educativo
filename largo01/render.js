@@ -6,7 +6,7 @@ const f=fs.readFileSync(R+'node_modules/@fontsource/lilita-one/files/lilita-one-
 await p.setContent(`<style>@font-face{font-family:"Lilita One";src:url(data:font/woff2;base64,${f})}</style><p style="font-family:Lilita One">a</p>`);await p.evaluate(`globalThis.ANCHO=${w};globalThis.ALTO=${h}`);
 for(const s of[R+'engine.js',R+'hosts.js',R+'film.js',__dirname+'/base.js',__dirname+'/fondos.js'])if(fs.existsSync(s))await p.addScriptTag({path:s});
 const J=f=>JSON.parse(fs.readFileSync(f)),dat=[J('env.json'),J('times.json'),J('words.json'),J('dur.json')];await p.evaluate(([e,T,D,d])=>{TM=T;WD=D;DUR=d;SH=1e9},dat);
-for(const s of['parte.js'])if(fs.existsSync(s))await p.addScriptTag({path:s});
+for(const s of['../extra.js','parte.js'])if(fs.existsSync(s))await p.addScriptTag({path:s});
 await p.evaluate(async([e])=>{await init(e);buildHosts();buildFilm();baseInit()},dat);
 fs.mkdirSync(out,{recursive:true});const T=k=='still'?process.argv.slice(4).map(Number):null;
 for(let i=T?0:+k;i<(T?T.length:+tot);i+=T?1:+n){const t=T?T[i]:i/30;fs.writeFileSync(`${out}/${String(i).padStart(4,'0')}.jpg`,Buffer.from(await p.evaluate(t=>{cuadro(X,t);return C.toDataURL('image/jpeg',.93).split(',')[1]},t),'base64'))}

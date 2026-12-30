@@ -1,2 +1,2 @@
-# bash ../parte.sh   (desde pN) junta cuadros y mix.wav (antes: mezcla.py y norm.py)
-n=${PWD##*/p} && ffmpeg -v error -y -framerate 30 -i fr/%04d.jpg -i mix.wav -c:v libx264 -preset veryfast -crf 19 -threads 4 -pix_fmt yuv420p -color_range tv -vf scale=out_range=tv -c:a aac -b:a 192k -movflags +faststart -shortest ../../entrega/largo01_parte$n.mp4 && ls -la ../../entrega/largo01_parte$n.mp4 && ffprobe -v error -show_entries format=duration -of csv=p=0 ../../entrega/largo01_parte$n.mp4
+# bash ../../largo01/parte.sh   (desde largoNN/pN) junta cuadros y mix.wav (antes: mezcla.py y norm.py)
+n=${PWD##*/p}; L=$(basename "$(dirname "$PWD")"); o=../../entrega/${L}_parte$n.mp4; ffmpeg -v error -y -framerate 30 -i fr/%04d.jpg -i mix.wav -c:v libx264 -preset veryfast -crf 19 -threads 4 -pix_fmt yuv420p -color_range tv -vf scale=out_range=tv -c:a aac -b:a 192k -movflags +faststart -shortest $o && ls -la $o && ffprobe -v error -show_entries format=duration -of csv=p=0 $o
