@@ -1,4 +1,4 @@
-const W=1080,H=1920,S2=2700,TAU=Math.PI*2;
+const W=globalThis.ANCHO||1080,H=globalThis.ALTO||1920,S2=2700,TAU=Math.PI*2;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,t)=>a+(b-a)*t,pr=(t,a,b)=>cl((t-a)/(b-a));
 const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,oc=x=>1-Math.pow(1-x,3);
 const back=x=>1+2.7*Math.pow(x-1,3)+1.7*Math.pow(x-1,2);

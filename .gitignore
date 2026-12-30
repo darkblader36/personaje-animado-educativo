@@ -11,4 +11,5 @@ s[0-9]/
 *.mp4
 *.wav
 *.zip
+render.log
 canal/v*.png
