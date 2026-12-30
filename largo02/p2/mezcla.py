@@ -1,7 +1,7 @@
 import sys;sys.path.insert(0,'../../largo01')
 from sonido import *
 exec(open('../efectos.py').read())
-TAQ=1.9;SER=fin('b1_7',.1);AZA=at('g4_4',-.35);SIE=w('g4_4',9,-.2);RUG=fin('g4_5',.1);HIP2=at('b1_8',-.75);CAS=at('g4_8',-.45);EXX=at('g4_9',-.35);VOL=fin('g4_9',.15);LAB=at('g4_10',-.35);OFI=at('ce_2',-.35);COM=at('g4_11',-.2);PI3=fin('g4_11',.55);BOL=PI3+1.85
+TAQ=1.9;SER=fin('b1_7',.1);AZA=at('g4_4',-.35);SIE=w('g4_4',9,-.2);RUG=fin('g4_5',.45);HIP2=at('b1_8',-.75);CAS=at('g4_8',-.45);EXX=at('g4_9',-.35);VOL=fin('g4_9',.15);LAB=at('g4_10',-.35);OFI=at('ce_2',-.35);COM=at('g4_11',-.2);PI3=fin('g4_11',.55);BOL=PI3+1.85
 musica('cumbia',TAQ,AZA,1,fs=.15);musica('chip',AZA+.05,SIE,.7,fs=.03);musica('pelea',SIE+.75,w('g4_4',12,-.1),.75,fs=.05);musica('espera',w('g4_4',12,-.1),at('g4_5',-.35),1.1,fs=.05);musica('pelea',at('g4_5',-.3),RUG,.8,fs=.03)
 musica('sueno',RUG+.1,at('g4_7',-.36),1.3,fs=.02);musica('chip',CAS,EXX,.95,fs=.1);musica('tele',EXX,w('g4_9',9,-.4),.8,fs=.1);musica('noir',w('g4_9',9,-.3),w('g4_9',12,-.05),1.1,fs=.05);musica('cumbia',w('g4_9',12),VOL-.02,1.1,fs=.03)
 musica('espera',LAB,OFI,1);musica('cobro',OFI,COM,.9);musica('mapo',COM,PI3,1);musica('noir',BOL+.2,fin('g5_1',.3),1.25,fs=.15);musica('raro',fin('g5_1',.35),fin('g5_1',1.45),.9,fs=.03);musica('noir',at('cl_5',-.3),fin('cl_5',.3),1.2,fs=.05);musica('noir',at('g5_3',-.2),D,1)

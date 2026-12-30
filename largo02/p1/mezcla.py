@@ -1,6 +1,6 @@
 import sys;sys.path.insert(0,'../../largo01')
 from sonido import *
-PA1=fin('g1_4',.35);DEP=PA1+1.95;HIP=fin('g1_5',.25);PA2=fin('b1_3',.35);CAL=PA2+1.75;GYM=at('g1_8',-.35);SOP=fin('g1_9',.25);PA3=SOP+1.5;OID=PA3+1.65;OFI=OID+.55;DIN=at('am_1',-.95);CAB=at('g3_1',-.45);SIL=at('g3_2',-.35);DI2=fin('g3_2',.75);CAR=at('g3_3',-.3);REP=at('g3_4',-.1);LEE=fin('g3_4',.45);EST=at('g3_7',-.4);CAM=at('g3_8',-.35);GRI=at('g3_9',-.4);R0=fin('g3_9',.35)
+PA1=fin('g1_4',.5);DEP=PA1+1.95;HIP=fin('g1_5',.25);PA2=fin('b1_3',.5);CAL=PA2+1.75;GYM=at('g1_8',-.35);SOP=fin('g1_9',.25);PA3=SOP+1.5;OID=PA3+1.65;OFI=OID+.55;DIN=at('am_1',-.95);CAB=at('g3_1',-.45);SIL=at('g3_2',-.35);DI2=fin('g3_2',.75);CAR=at('g3_3',-.3);REP=at('g3_4',-.1);LEE=fin('g3_4',.45);EST=at('g3_7',-.4);CAM=at('g3_8',-.35);GRI=at('g3_9',-.4);R0=fin('g3_9',.35)
 def rasca(t,d=.4):A(np.sin(2*np.pi*np.cumsum(800*np.exp(-tt(d)*6))/sr)*np.minimum(1,(d-tt(d))*8),t,.2)
 def coro(t,d,g=.05):
     for n in(60,64,67,72,76):A(strg(n+12,d,.5),t,g)

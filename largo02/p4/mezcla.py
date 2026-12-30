@@ -1,7 +1,7 @@
 import sys;sys.path.insert(0,'../../largo01')
 from sonido import *
 exec(open('../efectos.py').read())
-OFI=1.9;CLA=at('g7_6',-.4);TIR=fin('g7_7',.35);DER=at('b1_11',-.4);MES=w('g7_8',4,-.15);CAM=at('g7_9',-.35);CUA=at('g7_10',-.3);PI4=fin('g7_11',.35);NOV=PI4+1.85;SUS=at('g9_1',-.2);BOT=w('g9_1',7,-.05);TRA=at('cl_10',-.1);OFF=fin('cl_10',.25);SIL=OFF+1.1;LE=fin('ce_3',.2)
+OFI=1.9;CLA=at('g7_6',-.4);TIR=fin('g7_7',.35);DER=at('b1_11',-.4);MES=w('g7_8',4,-.15);CAM=at('g7_9',-.35);CUA=at('g7_10',-.3);PI4=fin('g7_11',.5);NOV=PI4+1.85;SUS=at('g9_1',-.2);BOT=w('g9_1',7,-.05);TRA=at('cl_10',-.1);OFF=fin('cl_10',.25);SIL=OFF+1.1;LE=fin('ce_3',.2)
 musica('chip',OFI,w('ce_3',6,-.1),.9,fs=.03);musica('sueno',w('ce_3',6,-.1),w('ce_3',9,-.1),1.2,fs=.02);musica('ofi',LE,CLA+.05,.9);musica('ofi',CLA,at('ce_4',-.1),.9,fs=.05);musica('mapo',at('g7_7'),TIR,.9,fs=.1)
 musica('raro',DER,at('g7_8',-.05),1.1,fs=.03);musica('mapo',at('g7_8'),MES,.9);musica('chisme',MES,w('g7_8',20,-.15),.9,fs=.03);musica('pelea',w('g7_8',20,-.15),CAM,.85,fs=.05);musica('manana',CAM,w('g7_9',11,-.1),.9);musica('manana',w('g7_9',14,-.1),w('g7_9',18,-.1),.9,fs=.05);musica('epica',w('g7_9',18,-.1),CUA,.8);musica('cumbia',CUA,PI4,.85)
 musica('drama',NOV,at('b1_13',-.1),1.25);musica('drama',at('b1_13',-.1),at('am_2',-.3),1.5,fs=.02);musica('vals',at('cl_9',-.3),SUS,.9);musica('mapo',SUS+.8,BOT,.8,fs=.05);musica('cumbia',BOT,TRA,1,fs=.05)

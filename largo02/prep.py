@@ -30,9 +30,17 @@ def lineas(g):
             else:i+=1
         R=[(S[q][0],S[q][1],*R[q]) for q in range(len(S))]
     H=441;e=np.array([np.sqrt((y[i:i+H]**2).mean()) for i in range(0,len(y)-H,H)]);cut=[0]
+    # el corte va a la mitad del silencio mas largo que hay entre la penultima palabra de una frase y la segunda de la siguiente
+    pk=np.percentile(e,95)
     for i in range(1,len(L)):
-        a=max(r[3] for r in R if r[0]==i-1)-.12;b=min(r[2] for r in R if r[0]==i)+.06
-        z=e[int(a*100):max(int(b*100),int(a*100)+8)];low=np.where(z<=max(.004,z.min()*1.3))[0];cut.append((int(a*100)+low[len(low)//2])/100)
+        A=[r for r in R if r[0]==i-1];B=[r for r in R if r[0]==i];a=max((A[-1][2]+A[-1][3])/2-.25,cut[-1]+.1);b=(B[0][2]+B[0][3])/2+.35;q=e[int(a*100):int(b*100)]<pk*.05;best=(0,0);j=0
+        while j<len(q):
+            k=j
+            while k<len(q) and q[k]:k+=1
+            if k-j>best[1]-best[0]:best=(j,k)
+            j=max(k,j+1)
+        cut.append(int(a*100)/100+sum(best)/200)
+        if best[1]-best[0]<15 or '--ver' in sys.argv:print('corte',g,i,'silencio',best[1]-best[0],'cs |',A[-1][1],round(A[-1][3],2),'|',round(cut[-1],2),'|',B[0][1],round(B[0][2],2))
     cut.append(len(y)/SR);out={}
     for i in range(len(L)):
         c=y[int(cut[i]*SR):int(cut[i+1]*SR)];n=np.where(abs(c)>.012)[0];a=max(0,n[0]/SR-.02);b=min(len(c)/SR,n[-1]/SR+.06);c=c[int(a*SR):int(b*SR)];a+=cut[i]
@@ -45,7 +53,7 @@ def lineas(g):
         cum=np.concatenate([[0],np.cumsum(keep)])*.01;m=np.repeat(keep,H);m=np.concatenate([m,np.ones(len(c)-len(m),bool)]);c=c[m];f=220;c[:f]*=np.linspace(0,1,f);c[-f:]*=np.linspace(1,0,f)
         mp=lambda v:round(float(np.interp((v-a)/.01,np.arange(len(cum)),cum)),3)
         k=f'{g}.{i+1}';sf.write('/tmp/_l.wav',c,SR);subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/_l.wav','-b:a','192k',f'au/{k}.mp3'],check=True)
-        ws=[[w,mp(s),mp(t)] for r,w,s,t in R if r==i];h=400;y2=librosa.resample(c,orig_sr=SR,target_sr=24000);y2=y2/np.sqrt((y2[abs(y2)>.02]**2).mean())*.17
+        ws=[[w,mp(s),mp(t)] for r,w,s,t in R if r==i];ws[0][1]=.02;ws[-1][2]=round(len(c)/SR-.06,3);h=400;y2=librosa.resample(c,orig_sr=SR,target_sr=24000);y2=y2/np.sqrt((y2[abs(y2)>.02]**2).mean())*.17
         r=librosa.feature.rms(y=y2,frame_length=900,hop_length=h)[0];cc=librosa.feature.spectral_centroid(y=y2,sr=24000,n_fft=1024,hop_length=h)[0];r=np.clip(r/np.percentile(r,92)-.08,0,1.1)**.7;o_=[];p=0
         for v in r:p+=(v-p)*(.65 if v>p else .38);o_.append(round(float(p),3))
         out[k]={'d':len(c)/SR,'w':ws,'e':{'t':0,'o':o_,'w':np.clip((cc-1200)/2600,0,1).round(3).tolist()}}
