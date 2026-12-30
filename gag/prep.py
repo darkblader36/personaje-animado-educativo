@@ -2,7 +2,7 @@
 import json,os,subprocess,numpy as np,librosa,soundfile as sf
 # (punto de corte en el video viejo, aire al inicio, [(voz, pausa previa)], cola)
 S={'personaje-animado-educativo':[(6.5,.35,[('ta1',0),('be1',.35),('ta2',.3)],.75),(24.2,.35,[('ch1',0),('ne1',.1),('ma1',.35)],.55),(38.3,.25,[('be2',0),('ma2',.35),('va1',.4)],.45),(43.2,.3,[('ta3',0),('be3',.25)],.55)],
-'ep2':[(20.1,.35,[('co1',0),('do1',.05),('co2',.25)],.5),(26.9,.4,[('ox1',0),('ma1',.25),('ox2',.15)],.6),(53.2,.45,[('ga1',0),('le1',.35),('ga2',.3)],.7),(65.2,.3,[('ma2',0)],.35)],
+'ep2':[(20.1,.35,[('co1',0),('do1',.05),('co2',.25)],.5),(26.9,.4,[('ox1',0),('ma1',.25),('ox2',.15)],.6),(47.1,.12,[('ln1',0),('cr1',1.4)],.75),(53.2,.45,[('ga1',0),('le1',.35),('ga2',.3)],.7),(65.2,.3,[('ma2',0)],.35)],
 'ep3':[(16.2,.3,[('cu1',0),('ma1',.15)],.6),(19.866667,.5,[('es1',0),('ja1',.4)],.6),(32.4,.4,[('ob1',0),('je1',.3),('cu2',.35)],.6),(60.5,.3,[('li1',0),('lo1',.35)],.6)]}
 e=os.path.basename(os.getcwd());R=json.load(open('gag/raww.json'));old=json.load(open('dur.json')) if os.path.exists('dur.json') else 45.
 os.makedirs('gag/au',exist_ok=True);T,W,E,I={},{},{},[];off=0
