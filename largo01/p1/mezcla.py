@@ -1,13 +1,13 @@
 import sys;sys.path.insert(0,'..')
 from sonido import *
-L=at('g1_3',-.45);RV=fin('g1_4');H=47.3;O=49.8;LN=at('g2_4',-1.3);TI=fin('g2_5',.25);B=at('g2_6');M_=w('g2_7',6)
+L=at('g1_3',-.45);RV=fin('g1_4');H=47.3;O=49.8;LN=at('g2_4',-1.3);TI=fin('g2_5',.25);B=at('g2_6');M_=w('g2_7',9)
 musica('noche',.3,L-.05,.85,fs=.05);musica('mapo',L+.05,RV+.25,1);musica('tele',RV+.5,H-.05,.9,[(at('g2_2',-.6),at('g2_3',-.02))]);musica('ofi',O+.55,TI+.8,1,[(w('ce_1',7,-.05),at('g2_4',-.1))],fs=.05)
 musica('cumbia',B-.15,at('g2_7',-.3),1.1);musica('tele',at('g2_7',-.3),M_-.1,.9,fs=.05);musica('drama',fin('g2_7',.25),D,1.3,fs=.6)
 aire(.12,.5,.35,200,1500);A(boing(),.75,.12);ding(w('g1_2',3),.06)
-q=w('g1_2',12);[A(tone(2100 if i%2 else 1700,.07,25),q+i*.075,.13) for i in range(11)]
+q=w('g1_2',14);[A(tone(2100 if i%2 else 1700,.07,25),q+i*.075,.13) for i in range(11)]
 A(wood(900),L,.6);golpe_(L,.6);aire(L,.3,.4);burbujas(w('g1_3',5),11);burbujas(w('g1_3',9,.2),14);A(boing(),w('g1_4',5,.1),.12)
 aire(RV+.15,1.3,.6,200,2600);ratata(RV+.2,RV+1.3,.12,.1,220);brillo(RV+1.4);A(crash(),RV+1.4,.1)
-A(squeak()[:int(.3*sr)],at('b1_1',-.15),.05);A(pop(500),w('b1_1',4),.4);burbujas(w('g2_1',6),12);golpe_(w('b1_2',5),.45);aire(w('b1_2',5,-.1),.25,.4)
+A(squeak()[:int(.3*sr)],at('b1_1',-.15),.05);A(pop(500),w('b1_1',3),.4);burbujas(w('g2_1',6),12);golpe_(w('b1_2',5),.45);aire(w('b1_2',5,-.1),.25,.4)
 # tic en el ojo
 z=at('g2_2',-.3)
 while z<fin('g2_2',.4):A(tone(2600,.06,40),z,.09);z+=.37
