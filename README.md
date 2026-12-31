@@ -10,10 +10,15 @@ Proyecto editable de **Mapo Enseña**: videos verticales animados donde Mapo, un
 | `ep4/` | ¿Por qué te da hipo? |
 | `ep5/` | ¿Por qué lloras al cortar cebolla? |
 | `ep6/` | ¿Por qué no puedes hacerte cosquillas tú mismo? |
+| `largo01/` | Video largo: ¿Qué le pasa a tu cuerpo si no duermes? (y herramientas compartidas) |
+| `largo02/` | Video largo: ¿Qué le pasa a tu cerebro si no sueltas el celular? |
+| `guiones/`, `youtube/` | Guiones, subtítulos y textos para publicar |
 | `canal/` | Foto de perfil, portada y descripción de YouTube |
 | `totopo/` | Prueba de estilo inicial |
 
 `engine.js` es el motor, `hosts.js` dibuja a Mapo y `render.js` genera los cuadros. En cada episodio: `words.json` y `times.json` son el guion y los tiempos, `au/` las voces y `raw/` las tomas originales.
+
+La guía completa para hacer videos nuevos está en `CLAUDE.md`.
 
 ## Requisitos
 
