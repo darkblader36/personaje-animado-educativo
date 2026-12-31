@@ -16,6 +16,9 @@ Fábrica de videos animados para YouTube: todo se dibuja con código (Canvas 2D)
 ### Solo Mapo Enseña
 No cambiar el diseño ni la voz de Mapo. No parece doctor. Sin ajolotes ni temas del espacio exterior. Habla según `guiones/estilo-mapo.md`. Los largos duran más de 9 minutos y cierran con una pantalla final que anuncia el siguiente. Pendiente: aprobar `guiones/largo-03-refresco.md` (no producirlo antes).
 
+### Solo Grúa 9
+Serie original de comedia para adultos, horizontal, con capítulos de unos 20 minutos y una historia que avanza por temporada. Biblia en `guiones/grua9/biblia.md`. Sin narrador en los capítulos; los cortos con narrador son solo de prueba y no se publican. Casi nada de texto en pantalla y subtítulos aparte: saldrá en español y luego en inglés. Pendiente: aprobar `guiones/grua9/corto-00.md` (no producirlo antes).
+
 ## Trabajo con GitHub
 Repositorio **público**. Commit y push directo a `main`, sin pull request. Nunca subir claves, `.env`, enlaces firmados, videos, cuadros ni paquetes instalados. Si hay duda de si algo es secreto, preguntar antes. Los videos terminados se mandan al usuario: no se guardan aquí.
 

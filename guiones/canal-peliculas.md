@@ -1,5 +1,7 @@
 # Canal nuevo: resúmenes de películas en un minuto
 
+> **Cancelado.** No se animan películas ni personajes de otros. El proyecto ahora es la serie original *Grúa 9*: ver `grua9/biblia.md`.
+
 ## Lo que pidió el usuario
 - Resumir una película en alrededor de un minuto, y nunca menos de 1 minuto.
 - **No hay personaje fijo.** Se simulan los personajes de cada película, con escenas muy cortas y graciosas.

@@ -1,5 +1,7 @@
 # Star Wars: Episodio 1, en menos de 2 minutos
 
+> **Cancelado: no producir.** Los personajes y la historia tienen dueño.
+
 Canal de películas, video 01. Vertical (1080×1920). **Borrador para revisión: no hay voces ni animación hasta que el usuario lo apruebe.**
 
 Los textos con `>` se dicen; lo que va en *cursiva* se ve.
