@@ -1,6 +1,6 @@
 # Grúa 9 — corto de prueba
 
-Horizontal, para reutilizar personajes y escenarios en el capítulo 1. Solo para verlo, no se publica. **Borrador: sin voces ni animación hasta que el usuario lo apruebe.**
+Horizontal, para reutilizar personajes y escenarios en el capítulo 1. Solo para verlo, no se publica. **Guion aprobado.** Faltan por aprobar los dibujos antes de generar voces.
 
 Los textos con `>` se dicen; lo que va en *cursiva* se ve. Aquí sí hay narrador: grave, muy serio y sin compasión. Los personajes lo oyen.
 
