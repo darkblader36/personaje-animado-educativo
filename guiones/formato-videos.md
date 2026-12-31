@@ -7,7 +7,7 @@ Sacado de ver los seis cortos y los dos largos ya hechos. **Leer antes de escrib
 2. **Una persona común en una situación simple** a la que le pasa eso: comer un taco, ir en camión, estar en la alberca, tener hipo en la biblioteca.
 3. **Enseguida entramos al cuerpo o a la cosa.** Ahí vive el video.
 4. **El chiste es la explicación.** Cada parte del proceso es un personaje o un lugar: las neuronas contestan un call center, la cebolla es un edificio con vecinos, el gas es un vuelo comercial, el cerebelo es adivina. Quitando el chiste se pierde el dato.
-5. **Mapo guía y explica:** dice entre la mitad y cuatro quintas partes de las palabras y sale en casi todas las escenas, chiquito abajo o en grande. Los demás sueltan una o dos frases.
+5. **Mapo guía y explica:** dice entre la mitad y cuatro quintas partes de las palabras y sale en casi todas las escenas, chiquito abajo o en grande. Los demás sueltan frases sueltas: ninguno pasa de 16 %.
 6. **Frases muy cortas.** Dato, remate, siguiente lugar. Un lugar nuevo cada 5 a 10 segundos y algo que cambia cada 2 o 3.
 7. **Un mito, un experimento o un dato raro** (oxígeno puro, el robot de cosquillas, 68 años con hipo) y honestidad: "nadie lo sabe con certeza".
 8. **Regresa la persona del inicio** con un último remate.
@@ -27,4 +27,4 @@ Personajes que ya salieron: Beto (picante, bostezo y los dos largos), Don Chuy, 
 Se suma a la fórmula, no la reemplaza: comparaciones de adulto (tu ex, la pareja, el jefe), algo insinuado una vez y una burla al espectador. Siempre pegado al dato.
 
 ## Por qué se rechazó el primer guion de la cruda
-Era una comedia de oficina: la Cruda y la Licenciada llevaban el video, Mapo comentaba desde afuera, el mejor chiste (el mensaje a Ramiro) no explicaba nada del cuerpo y casi no se entraba a él.
+El usuario solo dijo que se salía del estilo; esto es lo que se ve al compararlo. Era una comedia de oficina. La Cruda decía 28 % de las palabras, cuando en los cortos ningún secundario pasa de 16 %. Mapo no hacía la pregunta al inicio, el mejor chiste (el mensaje a Ramiro) no explicaba nada del cuerpo y casi no se entraba a él.
