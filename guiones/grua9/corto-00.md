@@ -1,6 +1,6 @@
 # Grúa 9 — corto de prueba
 
-Horizontal, para reutilizar personajes y escenarios en el capítulo 1. Solo para verlo, no se publica. **Guion aprobado.** Faltan por aprobar los dibujos antes de generar voces.
+Horizontal, para reutilizar personajes y escenarios en el capítulo 1. Solo para verlo, no se publica. **Guion aprobado.** Dibujos aprobados. Voces generadas en `corto00/`, falta que el usuario las apruebe.
 
 Los textos con `>` se dicen; lo que va en *cursiva* se ve. Aquí sí hay narrador: grave, muy serio y sin compasión. Los personajes lo oyen.
 
@@ -103,3 +103,17 @@ Los textos con `>` se dicen; lo que va en *cursiva* se ve. Aquí sí hay narrado
 *Soledad estira el brazo por la ventana y apaga la última estrella, como quien apaga una lámpara. Negro.*
 
 > SOLEDAD: Buenas noches.
+
+
+## Voces (ElevenLabs, `eleven_v4`)
+
+| Personaje | Voz | ID |
+|---|---|---|
+| Narrador | Manolo | `RuxZbr5XLmqJDwa00WGZ` |
+| Reme | Guadalupe | `4SvoAvHFF1wAZU7uCg9D` |
+| Pompilio | ChepeTuber | `Z3Yo0ZDlF39g2TT3XYHx` |
+| Moho | Fausto | `SbMj2UFx6WJvILenwe1D` |
+| Soledad | Yolanda | `T2hVhY4eduzTokIkSWvV` |
+| Gloria | Renata | `IupJPZ6wOjAQMFANPnsX` |
+| Fermín | Ernesto | `MS8Qo3Hvu9TAfl6zv8lS` |
+| Plácido | JosePlan | `U7gtAPRc1sw2h98tq3fp` |
