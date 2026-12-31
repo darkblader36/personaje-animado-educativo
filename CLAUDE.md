@@ -14,10 +14,7 @@ Fábrica de videos animados para YouTube: todo se dibuja con código (Canvas 2D)
 - Público y personajes de cada canal son distintos: no mezclar a Mapo ni sus frases en otros canales.
 
 ### Solo Mapo Enseña
-No cambiar el diseño ni la voz de Mapo. No parece doctor. Sin ajolotes ni temas del espacio exterior. Habla según `guiones/estilo-mapo.md`. Los largos duran más de 9 minutos y cierran con una pantalla final que anuncia el siguiente. **Beto ya sale demasiado:** no ponerlo por costumbre; usar otros personajes, según el tema. Los cortos también llevan humor adulto (insinuado, sin groserías). Cortos ya hechos: picante, bostezo, dedos arrugados, hipo, cebolla y cosquillas. Cortos que siguen, uno a uno: cruda (guion en `guiones/corto-07-cruda.md`, por aprobar), gases, ronquidos, pena que te pone rojo, mariposas en el estómago y sueño después de comer. El siguiente largo es el del refresco. Pendiente: aprobar `guiones/largo-03-refresco.md` (no producirlo antes).
-
-### Solo Grúa 9
-Serie original de comedia para adultos, horizontal, con capítulos de unos 20 minutos y una historia que avanza por temporada. Biblia en `guiones/grua9/biblia.md`. Sin narrador en los capítulos; los cortos con narrador son solo de prueba y no se publican. Casi nada de texto en pantalla y subtítulos aparte: saldrá en español y luego en inglés. Personajes en `grua9/extra.js`; para verlos: `node grua9/hoja/hoja.js <carpeta>`. Guion del corto (`guiones/grua9/corto-00.md`) aprobado. Dibujos aprobados. Voces del corto ya generadas en `corto00/raw/` (no repetirlas); para oírlas juntas: `python3 oir.py salida.mp3` desde `corto00/`. Pendiente: que el usuario apruebe las voces antes de animar.
+No cambiar el diseño ni la voz de Mapo. No parece doctor. Sin ajolotes ni temas del espacio exterior. Habla según `guiones/estilo-mapo.md`. Los largos duran más de 9 minutos y cierran con una pantalla final que anuncia el siguiente. **Beto ya sale demasiado:** no ponerlo por costumbre; usar otros personajes, según el tema. Los cortos también llevan humor adulto (insinuado, sin groserías). Cortos ya hechos: picante, bostezo, dedos arrugados, hipo, cebolla y cosquillas. Cortos que siguen, uno a uno: cruda (`guiones/corto-07-cruda.md` fue **rechazado** por el usuario: se salía del estilo de Mapo; hay que reescribirlo), gases, ronquidos, pena que te pone rojo, mariposas en el estómago y sueño después de comer. El siguiente largo es el del refresco. Pendiente: aprobar `guiones/largo-03-refresco.md` (no producirlo antes).
 
 ## Trabajo con GitHub
 Repositorio **público**. Commit y push directo a `main`, sin pull request. Nunca subir claves, `.env`, enlaces firmados, videos, cuadros ni paquetes instalados. Si hay duda de si algo es secreto, preguntar antes. Los videos terminados se mandan al usuario: no se guardan aquí.
@@ -38,11 +35,11 @@ Si Chromium ya viene instalado, no descargarlo otra vez.
 | `largo01/sonido.py` | Instrumentos, estilos de música (`E`) y efectos, todo hecho con código |
 | `largo02/` | **El ejemplo más completo y corregido.** Copiar su estructura |
 | `ep2`–`ep6`, `gag/` | Videos verticales de Mapo (sistema anterior) |
-| `guiones/` | Guiones, estilo de Mapo y plan de películas |
+| `guiones/` | Guiones y estilo de Mapo |
 | `youtube/`, `largo01/miniatura/`, `canal/` | Subtítulos, textos, miniaturas y portada |
 
 ## Hacer un video nuevo
-Cada video va en una carpeta **en la raíz** (por ejemplo `peli01/`) con partes `p1`, `p2`… Los scripts usan rutas `../../largo01/`, así que no meterla más adentro.
+Cada video va en una carpeta **en la raíz** (por ejemplo `largo03/`) con partes `p1`, `p2`… Los scripts usan rutas `../../largo01/`, así que no meterla más adentro.
 
 1. **Voces:** ElevenLabs. Guardar los audios en `raw/` y su texto y tiempos en `raw/voces.json` (ver `largo02/raw`). Mirar los créditos antes. Nunca repetir una generación solo por reintentar: se cobra otra vez. Si se acaban los créditos, avisar al usuario: él recarga.
 2. **Orden y pausas:** `guion.py`. Luego `python3 prep.py` corta las voces y crea `times.json`, `words.json` y `dur.json`.
