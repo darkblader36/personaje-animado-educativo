@@ -1,6 +1,6 @@
 # ¿Por qué te da cruda?
 
-Video corto 07, vertical. **Segunda versión, borrador para revisión.** Los textos con `>` se dicen; lo demás se ve.
+Video corto 07, vertical. **Guion aprobado y video hecho (`corto07/`).** Los textos con `>` se dicen; lo demás se ve.
 
 **Quién sale:** Mapo guía todo · **la tía Lucha**, que anoche cerró la pista de baile · y, dentro de su cuerpo, **el Velador**, **Don Hígado**, **un Soldado** y **el Cerebro**.
 
