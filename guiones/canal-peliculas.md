@@ -5,6 +5,10 @@
 - **No hay personaje fijo.** Se simulan los personajes de cada película, con escenas muy cortas y graciosas.
 - Animación similar a la de Mapo, siempre en movimiento, nunca una sola escena.
 - Humor y frases que identifiquen al canal.
+- Cambiar las escenas de la película para que den más risa, y simular también los escenarios de fondo.
+- Todos los videos abren diciendo el nombre: "[Película], en menos de dos minutos".
+- Sin Mapo, sin clips y sin música de la película.
+- Primera película: **Star Wars: Episodio 1**. Guion en `peli-01-star-wars-1.md`, pendiente de aprobar. No generar voces ni animar antes.
 
 ## Propuesta de formato (falta que el usuario la apruebe)
 - Vertical 1080×1920, de 60 a 75 segundos, 12 a 18 escenas de 3 a 6 segundos.
@@ -22,4 +26,4 @@ Bajan el riesgo; no lo eliminan, porque los personajes y la historia pueden esta
 - Las películas y novelas de dominio público son el arranque más seguro. Verificar cada una.
 
 ## Por decidir
-Nombre del canal, voz del narrador, primera película, idioma.
+Nombre del canal, voz del narrador, idioma.
