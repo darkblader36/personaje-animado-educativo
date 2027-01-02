@@ -4,7 +4,8 @@ Sacado de ver los seis cortos y los dos largos ya hechos. **Leer antes de escrib
 
 ## Cortos (vertical, de 71 a 105 segundos)
 1. **Mapo hace la pregunta en el primer segundo**, a cuadro y con el título grande. Sin prólogo.
-2. **Una persona común en una situación simple** a la que le pasa eso: comer un taco, ir en camión, estar en la alberca, tener hipo en la biblioteca.
+2. **No presentar al personaje secundario** (nada de "Él es Rubén" o "Ella es la tía Lucha"): que entre actuando y se entienda solo. Pedido por el usuario el 2 de enero de 2027, a partir del corto 09.
+   **Una persona común en una situación simple** a la que le pasa eso: comer un taco, ir en camión, estar en la alberca, tener hipo en la biblioteca.
 3. **Enseguida entramos al cuerpo o a la cosa.** Ahí vive el video.
 4. **El chiste es la explicación.** Cada parte del proceso es un personaje o un lugar: las neuronas contestan un call center, la cebolla es un edificio con vecinos, el gas es un vuelo comercial, el cerebelo es adivina. Quitando el chiste se pierde el dato.
 5. **Mapo guía y explica:** dice entre la mitad y cuatro quintas partes de las palabras y sale en casi todas las escenas, chiquito abajo o en grande. Los demás sueltan frases sueltas: ninguno pasa de 16 %.

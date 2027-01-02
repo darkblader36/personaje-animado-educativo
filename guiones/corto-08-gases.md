@@ -1,6 +1,6 @@
 # ¿Por qué te dan gases?
 
-Video corto 08, vertical. **Borrador para revisión: no gastar voces hasta que se apruebe.** Los textos con `>` se dicen; lo demás se ve.
+Video corto 08, vertical. **Guion aprobado y video hecho** (`corto08/`, 1:58). Los textos con `>` se dicen; lo demás se ve.
 
 **Quién sale:** Mapo guía todo · **Rubén**, que hoy conoce a sus suegros · **doña Carmen**, la suegra · **don Nacho**, el suegro, que no suelta el periódico · y, dentro del cuerpo, **la Bacteria**, **el Azufre** y **el Cadenero**.
 
